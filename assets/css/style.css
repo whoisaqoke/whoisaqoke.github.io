@@ -696,7 +696,6 @@ html[data-theme='light'] .portrait__ring { opacity: .26; }
 .eyebrow {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
   margin-bottom: 16px;
   font-family: var(--font-mono);
   font-size: .74rem;
@@ -705,19 +704,6 @@ html[data-theme='light'] .portrait__ring { opacity: .26; }
   text-transform: uppercase;
   color: var(--text-2);
 }
-.eyebrow__num {
-  display: inline-grid;
-  place-items: center;
-  min-width: 30px;
-  padding: 3px 8px;
-  border-radius: 999px;
-  border: 1px solid rgba(var(--accent-rgb), .32);
-  background: var(--grad-soft);
-  font-size: .72rem;
-  color: var(--accent);
-  letter-spacing: .04em;
-}
-
 .section__title {
   font-family: var(--font-display);
   font-weight: 600;
