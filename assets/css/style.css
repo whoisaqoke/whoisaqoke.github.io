@@ -798,18 +798,6 @@ html[data-theme='light'] .portrait__ring { opacity: .26; }
   letter-spacing: .01em;
   color: #9a9a9a;
 }
-.code-card__lang {
-  margin-left: auto;
-  padding: 3px 9px;
-  border-radius: 6px;
-  border: 1px solid rgba(97, 175, 239, .35);
-  background: rgba(97, 175, 239, .12);
-  font-family: var(--font-mono);
-  font-size: .66rem;
-  font-weight: 500;
-  letter-spacing: .03em;
-  color: #61afef;
-}
 .code {
   padding: 20px 22px 24px;
   overflow-x: auto;
@@ -1756,7 +1744,6 @@ html[data-theme='light'] .dots i.on { box-shadow: 0 0 0 3px rgba(var(--accent-rg
   }
   .code-card__bar { background: #ececec !important; border-color: #ddd !important; }
   .code-card__file { color: #666666 !important; }
-  .code-card__lang { color: #4078f2 !important; border-color: #b9d1f7 !important; background: #e9f1fd !important; }
   .code { color: #383a42 !important; font-size: 8.4pt; line-height: 1.6; padding: 3mm 4mm; overflow: visible; }
   .c-kw { color: #a626a4 !important; }
   .c-cls { color: #c18401 !important; }
