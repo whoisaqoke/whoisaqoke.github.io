@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кирилл Мелюх — инженер-программист | Python, SQL, Git</title>
+  <meta name="description" content="Резюме Кирилла Мелюха — инженера-программиста: Python, FastAPI, SQL, SQLite, Git, Linux, Docker. Удалённая работа, стажировки, любой стек.">
+  <meta name="author" content="Кирилл Мелюх">
+  <meta name="theme-color" content="#1e1e1e">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Кирилл Мелюх — инженер-программист">
+  <meta property="og:description" content="Python · FastAPI · SQL · SQLite · Git. Открыт к удалённой работе, стажировкам и проектам на любом стеке.">
+  <meta property="og:image" content="assets/img/photo.jpg">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Кирилл Мелюх",
+      "jobTitle": "Инженер-программист",
+      "email": "mailto:probablyt84@icloud.com",
+      "telephone": "+375256277604",
+      "address": { "@type": "PostalAddress", "addressLocality": "Могилёв", "addressCountry": "BY" },
+      "sameAs": ["https://github.com/whoisaqoke"],
+      "alumniOf": "МГУ им. А. А. Кулешова, физико-математический факультет, «Программная инженерия»",
+      "knowsLanguage": ["en"],
+      "knowsAbout": ["Python", "FastAPI", "SQL", "SQLite", "Git", "Linux", "Docker", "QA", "C#", ".NET Framework"]
+    }
+  </script>
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('resume-theme');
+        if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body id="top">
+
+  <!-- Прогресс прокрутки -->
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- Декоративный фон -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__grid"></div>
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="blob blob--3"></div>
+    <div class="bg__noise"></div>
+  </div>
+
+  <main>
+
+    <!-- ======== HERO ======== -->
+    <section class="hero" aria-label="Краткая информация">
+      <div class="container hero__inner">
+
+        <div class="hero__content">
+          <p class="status" data-hero="1">
+            <span class="status__dot" aria-hidden="true"></span>
+            <span>Открыт к предложениям</span>
+            <span class="status__sep" aria-hidden="true"></span>
+            <span class="status__muted">Удалённо · Могилёв</span>
+          </p>
+
+          <h1 class="hero__title" data-hero="2">
+            <span class="hero__name-line">Кирилл</span>
+            <span class="hero__name-line grad">Мелюх</span>
+          </h1>
+
+          <p class="hero__role" data-hero="3">Инженер-программист</p>
+
+          <p class="hero__typed" data-hero="4" aria-label="Разрабатываю на Python. Делаю API на FastAPI. Работаю с базами данных и SQL. Обрабатываю большие объёмы информации. Контролирую версии кода в Git.">
+            <span class="hero__prompt" aria-hidden="true">&gt;_</span>
+            <span id="typed" aria-hidden="true">Разрабатываю на Python</span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero__lead" data-hero="5">
+            Студент физико-математического факультета МГУ им. А.&nbsp;А.&nbsp;Кулешова, направление «Программная инженерия». Развиваюсь как Python-разработчик: работаю с базами данных, SQL и большими объёмами информации. Открыт к удалённой работе, стажировкам и проектам — рассматриваю любой стек.
+          </p>
+
+          <ul class="hero__meta" data-hero="6">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Могилёв, Беларусь
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+              Удалённый формат
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+              Выпуск 2028
+            </li>
+          </ul>
+
+          <div class="hero__actions" data-hero="7">
+            <a class="btn btn--primary" href="mailto:probablyt84@icloud.com?subject=%D0%9F%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg>
+              Написать мне
+            </a>
+            <a class="btn btn--ghost" href="assets/files/kirill-melyukh-resume.pdf" download="Кирилл Мелюх — резюме.pdf">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg>
+              Скачать PDF
+            </a>
+            <a class="btn btn--ghost" href="https://github.com/whoisaqoke" target="_blank" rel="noopener noreferrer" aria-label="Профиль на GitHub — github.com/whoisaqoke (откроется в новой вкладке)">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-hero="8">
+          <div class="portrait">
+            <div class="portrait__ring" aria-hidden="true"></div>
+            <div class="portrait__glow" aria-hidden="true"></div>
+            <div class="portrait__frame">
+              <img src="assets/img/photo.jpg" alt="Фото Кирилла Мелюха" width="800" height="800" fetchpriority="high">
+              <span class="portrait__shine" aria-hidden="true"></span>
+            </div>
+
+            <span class="float-chip float-chip--1" aria-hidden="true"><i class="chip-dot chip-dot--py"></i>Python</span>
+            <span class="float-chip float-chip--2" aria-hidden="true"><i class="chip-dot chip-dot--sql"></i>SQL</span>
+            <span class="float-chip float-chip--3" aria-hidden="true"><i class="chip-dot chip-dot--git"></i>Git</span>
+            <span class="float-chip float-chip--4" aria-hidden="true"><i class="chip-dot chip-dot--dk"></i>Docker</span>
+          </div>
+        </div>
+
+      </div>
+
+      <a class="scroll-hint" href="#about" aria-label="Прокрутить к разделу «О себе»">
+        <span class="scroll-hint__mouse" aria-hidden="true"><i></i></span>
+        <span>Листайте вниз</span>
+      </a>
+    </section>
+
+    <!-- ======== 01 О СЕБЕ ======== -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="eyebrow">О себе</span>
+          <h2 class="section__title">Профессиональный <span class="grad">профиль</span></h2>
+        </header>
+
+        <div class="about">
+          <div class="about__text">
+            <p data-reveal>
+              Мне 20 лет, я учусь на физико-математическом факультете МГУ им. А.&nbsp;А.&nbsp;Кулешова по специальности «Программная инженерия». Окончание обучения — в 2028 году.
+            </p>
+            <p data-reveal style="--d:.08s">
+              Основной язык программирования — <strong>Python</strong>, разрабатываю REST API на <strong>FastAPI</strong>. Работаю с базами данных: <strong>SQL</strong>, <strong>SQLite</strong>, обработка больших объёмов информации. Контроль версий веду через <strong>Git</strong>.
+            </p>
+            <p data-reveal style="--d:.16s">
+              Дополнительно на базовом уровне знаю <strong>Linux</strong> и <strong>Docker</strong>, понимаю задачи <strong>QA</strong>; <strong>C#</strong> и платформа <strong>.NET Framework</strong> — средний уровень. Английский язык — уровень <strong>B2</strong>.
+            </p>
+            <p data-reveal style="--d:.24s">
+              Ищу позицию инженера-программиста в удалённом формате: полная или частичная занятость, проектная работа. Рассматриваю стажировки и предложения на любом стеке — готов погружаться в задачи проекта и осваивать новые инструменты.
+            </p>
+
+            <ul class="about__points">
+              <li data-reveal style="--d:.06s">
+                <span class="about__point-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span>
+                <div><strong>Python — основной инструмент</strong><span>Прикладные задачи и работа с данными</span></div>
+              </li>
+              <li data-reveal style="--d:.14s">
+                <span class="about__point-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12v7c0 1.66 3.58 3 8 3s8-1.34 8-3v-7"/></svg></span>
+                <div><strong>Данные и базы данных</strong><span>SQL, SQLite, большие объёмы информации</span></div>
+              </li>
+              <li data-reveal style="--d:.22s">
+                <span class="about__point-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 7 5 5-5 5m8 0h6"/></svg></span>
+                <div><strong>Инструменты разработки</strong><span>Git, базово Linux и Docker, понимание QA</span></div>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="about__aside">
+            <div class="code-card" data-reveal style="--d:.1s" data-spot>
+              <div class="code-card__bar">
+                <span class="code-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="code-card__file">profile.py</span>
+              </div>
+              <pre class="code" tabindex="0" aria-label="Код, описывающий профиль Кирилла"><code><span class="c-kw">class</span> <span class="c-cls">Engineer</span>:
+    <span class="c-var">name</span>     = <span class="c-str">"Кирилл Мелюх"</span>
+    <span class="c-var">role</span>     = <span class="c-str">"Инженер-программист"</span>
+    <span class="c-var">stack</span>    = [<span class="c-str">"Python"</span>, <span class="c-str">"FastAPI"</span>, <span class="c-str">"SQL"</span>]
+    <span class="c-var">db</span>       = [<span class="c-str">"SQLite"</span>]
+    <span class="c-var">tools</span>    = [<span class="c-str">"Git"</span>, <span class="c-str">"Linux"</span>, <span class="c-str">"Docker"</span>, <span class="c-str">"QA"</span>]
+    <span class="c-var">projects</span> = [<span class="c-str">"osmanager"</span>, <span class="c-str">"aerk-frontend"</span>]
+    <span class="c-var">open_to</span>  = [<span class="c-str">"стажировки"</span>, <span class="c-str">"любой стек"</span>]
+    <span class="c-var">ready</span>    = <span class="c-bool">True</span></code></pre>
+            </div>
+
+            <ul class="facts" data-reveal style="--d:.18s" aria-label="Краткие факты">
+              <li><span>Возраст</span><strong>20 лет</strong></li>
+              <li><span>Город</span><strong>Могилёв</strong></li>
+              <li><span>Формат</span><strong>Удалённо</strong></li>
+              <li><span>Выпуск</span><strong>2028</strong></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== Бегущая строка технологий ======== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="marquee__group">
+          <span>Python</span><i>✦</i><span>FastAPI</span><i>✦</i><span>SQL</span><i>✦</i><span>SQLite</span><i>✦</i><span>Git</span><i>✦</i><span>Linux</span><i>✦</i><span>Docker</span><i>✦</i><span>QA</span><i>✦</i><span>C#</span><i>✦</i><span>.NET Framework</span><i>✦</i><span>Базы данных</span><i>✦</i>
+        </span>
+        <span class="marquee__group">
+          <span>Python</span><i>✦</i><span>FastAPI</span><i>✦</i><span>SQL</span><i>✦</i><span>SQLite</span><i>✦</i><span>Git</span><i>✦</i><span>Linux</span><i>✦</i><span>Docker</span><i>✦</i><span>QA</span><i>✦</i><span>C#</span><i>✦</i><span>.NET Framework</span><i>✦</i><span>Базы данных</span><i>✦</i>
+        </span>
+      </div>
+    </div>
+
+    <!-- ======== 02 НАВЫКИ ======== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="eyebrow">Навыки</span>
+          <h2 class="section__title">Технологический <span class="grad">стек</span></h2>
+          <p class="section__lead">Уровень отмечен точками: три — средний, два — базовый, одна — начальное знакомство.</p>
+        </header>
+
+        <div class="skills-grid">
+
+          <article class="skill-card" data-reveal data-spot>
+            <div class="skill-card__head">
+              <span class="skill-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span>
+              <div>
+                <h3 class="skill-card__title">Языки и платформы</h3>
+                <p class="skill-card__sub">Python · FastAPI · C# · .NET</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill">
+                <div class="skill__info"><span class="skill__name">Python</span><span class="skill__level">Средний</span></div>
+                <span class="dots" role="img" aria-label="Средний уровень, 3 из 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+              </li>
+              <li class="skill">
+                <div class="skill__info"><span class="skill__name">FastAPI</span><span class="skill__level">Средний</span></div>
+                <span class="dots" role="img" aria-label="Средний уровень, 3 из 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+              </li>
+              <li class="skill">
+                <div class="skill__info"><span class="skill__name">C#</span><span class="skill__level">Средний</span></div>
+                <span class="dots" role="img" aria-label="Средний уровень, 3 из 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+              </li>
+              <li class="skill">
+                <div class="skill__info"><span class="skill__name">.NET Framework</span><span class="skill__level">Средний</span></div>
+                <span class="dots" role="img" aria-label="Средний уровень, 3 из 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-reveal style="--d:.1s" data-spot>
+            <div class="skill-card__head">
+              <span class="skill-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12v7c0 1.66 3.58 3 8 3s8-1.34 8-3v-7"/></svg></span>
+              <div>
+                <h3 class="skill-card__title">Данные и SQL</h3>
+                <p class="skill-card__sub">Базы данных и большие объёмы информации</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill">
+                <div class="skill__info"><span class="skill__name">SQL</span><span class="skill__level">Средний</span></div>
+                <span class="dots" role="img" aria-label="Средний уровень, 3 из 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+              </li>
+              <li class="skill">
+                <div class="skill__info"><span class="skill__name">SQLite</span><span class="skill__level">Средний</span></div>
+                <span class="dots" role="img" aria-label="Средний уровень, 3 из 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+              </li>
+              <li class="skill">
+                <div class="skill__info"><span class="skill__name">Работа с базами данных</span><span class="skill__level">Средний</span></div>
+                <span class="dots" role="img" aria-label="Средний уровень, 3 из 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+              </li>
+              <li class="skill">
+                <div class="skill__info"><span class="skill__name">Большие объёмы информации</span><span class="skill__level">Средний</span></div>
+                <span class="dots" role="img" aria-label="Средний уровень, 3 из 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-reveal style="--d:.2s" data-spot>
+            <div class="skill-card__head">
+              <span class="skill-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 7 5 5-5 5m8 0h6"/></svg></span>
+              <div>
+                <h3 class="skill-card__title">Инструменты и процессы</h3>
+                <p class="skill-card__sub">Разработка, инфраструктура, качество</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill">
+                <div class="skill__info"><span class="skill__name">Git</span><span class="skill__level">Средний</span></div>
+                <span class="dots" role="img" aria-label="Средний уровень, 3 из 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+              </li>
+              <li class="skill">
+                <div class="skill__info"><span class="skill__name">Linux</span><span class="skill__level">Базовый</span></div>
+                <span class="dots" role="img" aria-label="Базовый уровень, 2 из 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span>
+              </li>
+              <li class="skill">
+                <div class="skill__info"><span class="skill__name">Docker</span><span class="skill__level">Базовый</span></div>
+                <span class="dots" role="img" aria-label="Базовый уровень, 2 из 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span>
+              </li>
+              <li class="skill">
+                <div class="skill__info"><span class="skill__name">QA</span><span class="skill__level">Базовый</span></div>
+                <span class="dots" role="img" aria-label="Базовый уровень, 2 из 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span>
+              </li>
+            </ul>
+          </article>
+
+        </div>
+
+        <ul class="legend" data-reveal aria-label="Обозначения уровней">
+          <li><span class="dots dots--mini" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span> Средний — 3 из 5</li>
+          <li><span class="dots dots--mini" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span> Базовый — 2 из 5</li>
+          <li><span class="dots dots--mini" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></span> Знаком — 1 из 5</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======== 03 ПРОЕКТЫ ======== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="eyebrow">Проекты</span>
+          <h2 class="section__title">Проекты <span class="grad">на GitHub</span></h2>
+          <p class="section__lead">Личные и учебные работы из открытого профиля <a class="section__link" href="https://github.com/whoisaqoke" target="_blank" rel="noopener noreferrer">github.com/whoisaqoke</a> — десктоп на C#, мобильные приложения на Flutter и веб-фронтенд.</p>
+        </header>
+
+        <div class="projects-grid">
+          <a class="project-card" href="https://github.com/whoisaqoke/osmanager" target="_blank" rel="noopener noreferrer" data-reveal data-spot aria-label="Проект osmanager на GitHub (откроется в новой вкладке)">
+            <div class="project-card__top">
+              <span class="project-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>
+              <span class="project-card__lang">C# · .NET · WPF</span>
+            </div>
+            <h3 class="project-card__title">osmanager</h3>
+            <p class="project-card__desc">Приложение для управления загрузкой Windows: работа с BCD, поиск GRUB/EFI и установка системы из ISO/WIM через WinPE. Архитектура MVVM, тёмная и светлая темы.</p>
+            <div class="project-card__footer">
+              <ul class="project-card__tags"><li>.NET 10</li><li>WPF</li><li>MVVM</li></ul>
+              <span class="project-card__link">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </div>
+          </a>
+
+          <a class="project-card" href="https://github.com/whoisaqoke/movieexplorer" target="_blank" rel="noopener noreferrer" data-reveal style="--d:.06s" data-spot aria-label="Проект movieexplorer на GitHub (откроется в новой вкладке)">
+            <div class="project-card__top">
+              <span class="project-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5"/></svg></span>
+              <span class="project-card__lang">Flutter · Dart · SQLite</span>
+            </div>
+            <h3 class="project-card__title">movieexplorer</h3>
+            <p class="project-card__desc">Мобильное приложение для поиска фильмов: OMDB API, избранное в локальной базе SQLite, кэширование постеров и тёмный интерфейс в стиле Netflix.</p>
+            <div class="project-card__footer">
+              <ul class="project-card__tags"><li>Flutter</li><li>REST API</li><li>SQLite</li></ul>
+              <span class="project-card__link">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </div>
+          </a>
+
+          <a class="project-card" href="https://github.com/whoisaqoke/aerk-frontend" target="_blank" rel="noopener noreferrer" data-reveal style="--d:.12s" data-spot aria-label="Проект aerk-frontend на GitHub (откроется в новой вкладке)">
+            <div class="project-card__top">
+              <span class="project-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg></span>
+              <span class="project-card__lang">HTML · CSS · JavaScript</span>
+            </div>
+            <h3 class="project-card__title">aerk-frontend</h3>
+            <p class="project-card__desc">Фронтенд интернет-магазина AERK — экипировка для лыж и сноуборда: каталог с фильтрами и сортировкой, страницы товаров, корзина с хранением в localStorage.</p>
+            <div class="project-card__footer">
+              <ul class="project-card__tags"><li>Каталог</li><li>Корзина</li><li>JavaScript</li></ul>
+              <span class="project-card__link">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </div>
+          </a>
+
+          <a class="project-card" href="https://github.com/whoisaqoke/flutter-mp3-player" target="_blank" rel="noopener noreferrer" data-reveal style="--d:.18s" data-spot aria-label="Проект EchoPlay на GitHub (откроется в новой вкладке)">
+            <div class="project-card__top">
+              <span class="project-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+              <span class="project-card__lang">Flutter · Dart</span>
+            </div>
+            <h3 class="project-card__title">EchoPlay</h3>
+            <p class="project-card__desc">MP3-плеер для Android: библиотека треков, плейлисты, экран воспроизведения и добавление файлов с устройства. just_audio, Hive, Provider.</p>
+            <div class="project-card__footer">
+              <ul class="project-card__tags"><li>Flutter</li><li>just_audio</li><li>Hive</li></ul>
+              <span class="project-card__link">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== 04 ОБРАЗОВАНИЕ И ЯЗЫКИ ======== -->
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="eyebrow">Образование</span>
+          <h2 class="section__title">Образование и <span class="grad">языки</span></h2>
+        </header>
+
+        <div class="edu-grid">
+
+          <article class="edu-card" data-reveal data-spot>
+            <div class="edu-card__top">
+              <span class="edu-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span>
+              <span class="badge">Выпуск 2028</span>
+            </div>
+            <h3 class="edu-card__title">Могилёвский государственный университет им.&nbsp;А.&nbsp;А.&nbsp;Кулешова</h3>
+            <p class="edu-card__sub">Физико-математический факультет · специальность «Программная инженерия»</p>
+            <ul class="edu-card__tags">
+              <li>Неоконченное высшее</li>
+              <li>Могилёв</li>
+              <li>2028</li>
+            </ul>
+          </article>
+
+          <article class="lang-card" data-reveal style="--d:.12s" data-spot>
+            <div class="skill-card__head">
+              <span class="skill-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span>
+              <div>
+                <h3 class="skill-card__title">Языки</h3>
+                <p class="skill-card__sub">Знание языков</p>
+              </div>
+            </div>
+            <ul class="lang-list">
+              <li class="lang">
+                <div class="lang__head"><span class="lang__name">Английский</span><span class="lang__lvl">B2</span></div>
+                <div class="bar" role="img" aria-label="Уровень B2"><span style="--w:75%"></span></div>
+              </li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== 05 УСЛОВИЯ ======== -->
+    <section class="section" id="preferences">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="eyebrow">Условия работы</span>
+          <h2 class="section__title">Что я <span class="grad">ищу</span></h2>
+          <p class="section__lead">Кратко о формате сотрудничества — чтобы сэкономить время обеим сторонам.</p>
+        </header>
+
+        <div class="prefs-grid">
+          <article class="pref-card" data-reveal data-spot>
+            <span class="pref-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span>
+            <span class="pref-card__label">Желаемая позиция</span>
+            <strong class="pref-card__value">Инженер-программист</strong>
+            <span class="pref-card__note">Специализации: программист, разработчик</span>
+          </article>
+
+          <article class="pref-card" data-reveal style="--d:.06s" data-spot>
+            <span class="pref-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1 1.1-1.7 2.5-1.7s2.5.7 2.5 1.7-1 1.5-2.5 1.9-2.5.9-2.5 1.9 1.1 1.7 2.5 1.7 2.5-.7 2.5-1.7"/></svg></span>
+            <span class="pref-card__label">Ожидания по зарплате</span>
+            <strong class="pref-card__value">1 000 BYN <small>на руки</small></strong>
+            <span class="pref-card__note">Готов обсуждать условия</span>
+          </article>
+
+          <article class="pref-card" data-reveal style="--d:.12s" data-spot>
+            <span class="pref-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <span class="pref-card__label">Тип занятости</span>
+            <strong class="pref-card__value">Полная · частичная</strong>
+            <span class="pref-card__note">Проектная работа и разовые задания</span>
+          </article>
+
+          <article class="pref-card" data-reveal style="--d:.18s" data-spot>
+            <span class="pref-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+            <span class="pref-card__label">Формат работы</span>
+            <strong class="pref-card__value">Удалённо</strong>
+            <span class="pref-card__note">Из любого города, время в пути не важно</span>
+          </article>
+
+          <article class="pref-card" data-reveal style="--d:.24s" data-spot>
+            <span class="pref-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span class="pref-card__label">Локация и статус</span>
+            <strong class="pref-card__value">Могилёв, Беларусь</strong>
+            <span class="pref-card__note">Гражданство Беларуси, разрешение на работу — Беларусь</span>
+          </article>
+
+          <article class="pref-card" data-reveal style="--d:.3s" data-spot>
+            <span class="pref-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="m19 15 .7 1.8 1.8.7-1.8.7L19 20l-.7-1.8-1.8-.7 1.8-.7L19 15z"/></svg></span>
+            <span class="pref-card__label">Стажировки и стек</span>
+            <strong class="pref-card__value">Любой стек</strong>
+            <span class="pref-card__note">Рассматриваю стажировки и освоение новых технологий</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== 06 КОНТАКТЫ ======== -->
+    <section class="section section--contacts" id="contacts">
+      <div class="container">
+        <div class="contact-card" data-reveal data-spot>
+          <div class="contact-card__decor" aria-hidden="true"></div>
+          <span class="eyebrow">Контакты</span>
+          <h2 class="contact-card__title">Открыт к <span class="grad">предложениям</span></h2>
+          <p class="contact-card__lead">Ищу работу инженером-программистом с удалённым форматом, рассматриваю стажировки и любой стек. Предпочитаемый способ связи — телефон, также отвечаю на письма.</p>
+
+          <div class="contact-grid">
+            <div class="contact-item">
+              <span class="contact-item__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <div class="contact-item__body">
+                <span class="contact-item__label">Телефон · предпочитаемый способ связи</span>
+                <a class="contact-item__value" href="tel:+375256277604">+375 25 627-76-04</a>
+              </div>
+              <button class="copy-btn" type="button" data-copy="+375 25 627-76-04" aria-label="Скопировать номер телефона">
+                <svg class="icon icon--copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                <svg class="icon icon--done" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+              </button>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-item__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg></span>
+              <div class="contact-item__body">
+                <span class="contact-item__label">Email</span>
+                <a class="contact-item__value contact-item__value--email" href="mailto:probablyt84@icloud.com">probablyt84@icloud.com</a>
+              </div>
+              <button class="copy-btn" type="button" data-copy="probablyt84@icloud.com" aria-label="Скопировать email">
+                <svg class="icon icon--copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                <svg class="icon icon--done" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+              </button>
+            </div>
+
+            <a class="contact-item contact-item--link" href="https://github.com/whoisaqoke" target="_blank" rel="noopener noreferrer" aria-label="Профиль на GitHub — github.com/whoisaqoke (откроется в новой вкладке)">
+              <span class="contact-item__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span>
+              <span class="contact-item__body">
+                <span class="contact-item__label">GitHub · профиль</span>
+                <span class="contact-item__value">github.com/whoisaqoke</span>
+              </span>
+              <svg class="icon contact-item__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn btn--primary" href="tel:+375256277604">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Позвонить
+            </a>
+            <a class="btn btn--ghost" href="mailto:probablyt84@icloud.com?subject=%D0%9F%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg>
+              Написать на почту
+            </a>
+            <a class="btn btn--ghost" href="assets/files/kirill-melyukh-resume.pdf" download="Кирилл Мелюх — резюме.pdf">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg>
+              Скачать PDF
+            </a>
+          </div>
+
+          <p class="contact-card__note">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Могилёв, Беларусь · работаю удалённо
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Кирилл Мелюх · инженер-программист</p>
+      <p class="footer__meta">Резюме обновлено 17 ноября 2026 · <a href="https://github.com/whoisaqoke" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      <a class="footer__top" href="#top">Наверх <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <!-- Кнопка «наверх» -->
+  <a class="to-top" id="toTop" href="#top" aria-label="Наверх">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></svg>
+  </a>
+
+  <!-- Переключатель темы -->
+  <button class="theme-fab" id="themeToggle" type="button" aria-label="Переключить тему" title="Переключить тему">
+    <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+    <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  </button>
+
+  <!-- Уведомление о копировании -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

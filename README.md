@@ -106,4 +106,9 @@ resume-site/
 - PDF для скачивания пересобран из печатной версии сайта, чтобы он совпадал с текстом страницы
   (4 страницы A4; исходный PDF с rabota.by остался в `~/Загрузки/Мелюх Кирилл.pdf`).
 - сайт опубликован на GitHub Pages: репозиторий `whoisaqoke/whoisaqoke.github.io`
-  (ветка `main`, корень), адрес https://whoisaqoke.github.io/.
+  (ветка `main`, корень), адрес https://whoisaqoke.github.io/;
+- для форм, которым нужна ссылка с путём (`https://•••/•••`), в репозитории лежит полная
+  копия сайта в папке `resume/` — на Surge она доступна как
+  https://whoisaqoke-resume.surge.sh/resume/ (и на GitHub Pages будет
+  https://whoisaqoke.github.io/resume/). При правках не забывать обновлять обе копии
+  (`index.html` и `resume/index.html`, `assets/` и `resume/assets/`).
