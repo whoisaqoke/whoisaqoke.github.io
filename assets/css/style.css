@@ -1111,6 +1111,7 @@ html[data-theme='light'] .dots i.on { box-shadow: 0 0 0 3px rgba(var(--accent-rg
 }
 
 .lang-list { display: grid; gap: 20px; margin-top: 4px; }
+.lang-card .lang-list { margin-block: auto; padding-top: 8px; }
 .lang__head {
   display: flex;
   align-items: baseline;
